@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.container {
+  padding: 20px;
+}
+
+button.btn {
+  margin: 16px 0;
+  padding: 10px 16px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+select {
+  padding: 6px;
+  margin-left: 8px;
+}
